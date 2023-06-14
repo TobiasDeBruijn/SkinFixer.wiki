@@ -20,6 +20,12 @@ SkinFixer currently supports the following versions:
 - 1.19
 - 1.19.1
 - 1.19.2
+- 1.19.3
+- 1.19.4
+
+## 1.20
+- 1.20
+- 1.20.1
 
 
 Additional versions can be requested [here](https://github.com/TobiasDeBruijn/SkinFixer/issues/new/choose)
